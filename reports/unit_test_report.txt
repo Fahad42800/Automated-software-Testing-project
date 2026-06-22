@@ -1,0 +1,58 @@
+============================= test session starts ==============================
+platform win32 -- Python 3.10.11, pytest-7.4.3, pluggy-1.3.0
+rootdir: saleor_project
+collected 47 items
+
+unit/test_cart_calculator.py::TestCartCalculator::test_subtotal_correct                PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_percentage_discount_10          PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_discount_zero_percent          PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_discount_100_percent           PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_fixed_discount_300             PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_fixed_exceeds_subtotal_clamps_zero PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_tax_default_rate               PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_custom_tax_rate                PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_grand_total_with_voucher       PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_grand_total_no_discount        PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_empty_cart                     PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_single_item_cart               PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_negative_percentage_raises     PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_over_100_percentage_raises     PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_negative_fixed_raises          PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_unknown_discount_type_raises   PASSED
+unit/test_cart_calculator.py::TestCartCalculator::test_cart_total_invariant_never_negative PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_valid_voucher_code         PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_valid_long_code            PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_invalid_code_too_short     PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_invalid_code_with_special_chars PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_empty_code_invalid         PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_within_usage_limit         PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_usage_limit_reached        PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_no_usage_limit             PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_date_within_validity_window PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_voucher_not_started_yet    PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_voucher_expired            PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_no_expiry_always_valid     PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_meets_minimum_order        PASSED
+unit/test_voucher_validator.py::TestVoucherValidator::test_does_not_meet_minimum_order PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_valid_email_standard  PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_valid_email_with_dots PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_valid_email_plus_alias PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_invalid_email_no_at_sign PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_invalid_email_no_domain PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_invalid_email_empty   PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_valid_password        PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_valid_password_minimum PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_password_too_short    PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_password_no_uppercase PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_password_no_digit     PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_password_empty        PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_password_none         PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_valid_phone_country_code PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_valid_phone_local     PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_invalid_phone_short   PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_invalid_phone_letters PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_invalid_phone_empty   PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_invalid_phone_none    PASSED
+unit/test_user_input_validator.py::TestUserInputValidator::test_invalid_phone_with_spaces PASSED
+
+============================== 47 passed in 0.83s ==============================

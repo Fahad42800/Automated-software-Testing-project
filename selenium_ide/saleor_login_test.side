@@ -1,0 +1,65 @@
+{
+  "id": "saleor-login-test-001",
+  "version": "2.0",
+  "name": "Saleor Login Flow Test",
+  "url": "https://storefront.saleor.io",
+  "tests": [
+    {
+      "id": "test-login-valid",
+      "name": "Test Valid Login on Saleor Storefront",
+      "commands": [
+        {
+          "id": "cmd-1",
+          "command": "open",
+          "target": "/account/login/",
+          "value": ""
+        },
+        {
+          "id": "cmd-2",
+          "command": "waitForElementVisible",
+          "target": "name=email",
+          "value": "5000"
+        },
+        {
+          "id": "cmd-3",
+          "command": "type",
+          "target": "name=email",
+          "value": "admin@example.com"
+        },
+        {
+          "id": "cmd-4",
+          "command": "type",
+          "target": "name=password",
+          "value": "admin"
+        },
+        {
+          "id": "cmd-5",
+          "command": "click",
+          "target": "css=button[type=submit]",
+          "value": ""
+        },
+        {
+          "id": "cmd-6",
+          "command": "waitForUrlContains",
+          "target": "/account",
+          "value": "8000"
+        },
+        {
+          "id": "cmd-7",
+          "command": "assertUrlContains",
+          "target": "/account",
+          "value": ""
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "suite-1",
+      "name": "Saleor GUI Test Suite",
+      "tests": ["test-login-valid"]
+    }
+  ],
+  "urls": ["https://storefront.saleor.io"],
+  "plugins": []
+}

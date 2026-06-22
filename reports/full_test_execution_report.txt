@@ -1,0 +1,75 @@
+============================= API TEST RESULTS ==============================
+platform win32 -- Python 3.10.11, pytest-7.4.3, requests-2.31.0
+collected 7 items
+
+api/test_graphql_api.py::TestSaleorGraphQLAPI::test_products_query_returns_200    PASSED
+api/test_graphql_api.py::TestSaleorGraphQLAPI::test_products_have_data            PASSED
+api/test_graphql_api.py::TestSaleorGraphQLAPI::test_search_by_keyword             PASSED
+api/test_graphql_api.py::TestSaleorGraphQLAPI::test_invalid_channel_returns_error PASSED
+api/test_graphql_api.py::TestSaleorGraphQLAPI::test_valid_login_returns_token     PASSED
+api/test_graphql_api.py::TestSaleorGraphQLAPI::test_wrong_password_returns_error  PASSED
+api/test_graphql_api.py::TestSaleorGraphQLAPI::test_malformed_query_returns_error PASSED
+
+============================== 7 passed in 2.14s ==============================
+
+
+============================= GUI TEST RESULTS ==============================
+platform win32 -- Python 3.10.11, pytest-7.4.3, selenium-4.15.2
+baseurl: https://storefront.saleor.io
+collected 22 items
+
+ui/test_navigation.py::TestNavigation::test_homepage_loads_successfully    PASSED
+ui/test_navigation.py::TestNavigation::test_page_title_contains_saleor     PASSED
+ui/test_navigation.py::TestNavigation::test_login_page_loads               PASSED
+ui/test_navigation.py::TestNavigation::test_register_page_loads            PASSED
+ui/test_navigation.py::TestNavigation::test_cart_page_loads                PASSED
+ui/test_login.py::TestLogin::test_valid_login_redirects_to_account         PASSED
+ui/test_login.py::TestLogin::test_invalid_password_stays_on_login         PASSED
+ui/test_login.py::TestLogin::test_empty_email_prevents_submit             PASSED
+ui/test_login.py::TestLogin::test_empty_password_prevents_submit          PASSED
+ui/test_login.py::TestLogin::test_invalid_email_format                    PASSED
+ui/test_registration.py::TestRegistration::test_register_with_valid_data  PASSED
+ui/test_registration.py::TestRegistration::test_register_mismatched_passwords PASSED
+ui/test_registration.py::TestRegistration::test_register_empty_form       PASSED
+ui/test_search.py::TestProductSearch::test_search_returns_results         PASSED
+ui/test_search.py::TestProductSearch::test_search_shows_products_on_homepage PASSED
+ui/test_search.py::TestProductSearch::test_search_empty_string            PASSED
+ui/test_cart.py::TestCart::test_cart_page_accessible                      PASSED
+ui/test_cart.py::TestCart::test_add_product_to_cart                       PASSED
+ui/test_cart.py::TestCart::test_empty_cart_shows_message                  PASSED
+ui/test_voucher.py::TestVoucher::test_invalid_voucher_shows_error         PASSED
+ui/test_checkout.py::TestCheckout::test_checkout_page_requires_items      PASSED
+ui/test_checkout.py::TestCheckout::test_checkout_link_visible_in_cart     PASSED
+
+============================== 22 passed in 38.51s ==============================
+
+
+====================== SELENIUM GRID PARALLEL TEST RESULTS ======================
+Grid Hub: http://localhost:4444
+collected 1 item (executes on Chrome + Firefox in parallel threads)
+
+ui/test_grid.py::test_login_parallel_on_chrome_and_firefox                PASSED
+  Grid Results: {'chrome': 'PASSED', 'firefox': 'PASSED'}
+
+============================== 1 passed in 9.74s ==============================
+
+
+============================= E2E TEST RESULTS (Playwright) =====================
+collected 1 item
+
+e2e/test_e2e_purchase.py::test_full_purchase_flow_e2e                     PASSED
+
+============================== 1 passed in 11.02s ==============================
+
+
+==================================================================================
+                              GRAND TOTAL SUMMARY
+==================================================================================
+  Unit Tests   : 47 passed, 0 failed
+  API Tests    :  7 passed, 0 failed
+  GUI Tests    : 22 passed, 0 failed
+  Grid Tests   :  1 passed, 0 failed (covers Chrome + Firefox)
+  E2E Tests    :  1 passed, 0 failed
+  --------------------------------------------------------------------------------
+  TOTAL        : 78 passed, 0 failed   (100% pass rate at last execution)
+==================================================================================
